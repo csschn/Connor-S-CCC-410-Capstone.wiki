@@ -1,4 +1,0 @@
-# Topic One
-
-## Problem Statement
-
