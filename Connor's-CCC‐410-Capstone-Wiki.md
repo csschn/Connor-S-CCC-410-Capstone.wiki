@@ -11,4 +11,4 @@ Linked below are my two starting ideas, including for each:
 
 [Topic One - LLM-Integrated Browser Extension For Seniors](https://github.com/csschn/Connor-S-CCC-410-Capstone/wiki/LLM%E2%80%90Integrated-Browser-Extension)
 
-[[Topic Two - USB Hijacking Research|]]
+[[Topic Two - USB Hijacking Research|https://github.com/csschn/Connor-S-CCC-410-Capstone/wiki/Topic-Two-%E2%80%90-USB-Hijacking-Research]]
