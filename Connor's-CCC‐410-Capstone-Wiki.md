@@ -9,6 +9,6 @@ Linked below are my two starting ideas, including for each:
 * Scope
 * References
 
-[[Topic One|Topic One - LLM-Integrated Browser Extension]]
+[[Topic One - LLM-Integrated Browser Extension|Topic One]]
 
-[[Topic Two|Topic Two - USB Hijacking Research]]
+[[Topic Two - USB Hijacking Research|Topic Two]]
