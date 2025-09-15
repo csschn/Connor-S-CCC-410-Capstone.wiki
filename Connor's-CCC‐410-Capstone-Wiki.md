@@ -1,7 +1,13 @@
-# Capstone Topic Ideas
-Linked below are my two starting ideas, including problem statements, proposed solutions, scopes, and references.  
+# Connor's CCC410 Capstone Wiki
+This wiki will be used to document the process in researching and implementing my capstone, and contain 
 
+## Capstone Topic Ideas
+Linked below are my two starting ideas, including for each:
 
+* Problem Statement
+* Proposed Solution
+* Scope
+* References
 
 [[Topic One|Topic One]]
 
