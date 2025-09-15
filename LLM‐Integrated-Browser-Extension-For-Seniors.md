@@ -13,6 +13,9 @@ For this project, I would be working with programming browser extensions, machin
 
 ## References
 [Gmail API](https://developers.google.com/workspace/gmail/api/guides)
+
 [AI-Powered Spam Filter](https://community.mailcow.email/d/4541-ai-powered-spam-filtering)
+
 [Tensor Flow](https://www.tensorflow.org/)
+
 [Chrome Extensions](https://developer.chrome.com/docs/extensions/get-started)
