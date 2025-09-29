@@ -13,3 +13,23 @@ This resource describes the creation of a "...spam detection model with pre-trai
 On the GASA webpage, the author discusses a potential method for an LLM phishing detection system for webpages.  It splits it in two phases, Phase 1, Brand Identification, where the LLM attempts to verify the brand that the website is supposedly from, and Phase 2, where the LLM attempts to identify the domain name in the URL.  Overall the author found that multimodal LLMs had a very high detection rate when it came to phishing webpages.  The work was helpful as it described the usage of LLMs in conjunction with phishing, but in this case it was only done with webpages, not emails.  [5]   
 
 The author of this resource discusses using Google Colab to run "...LLM-based analyses" to analyze potential phishing emails.  The use of Ollama is also mentioned, with it being used to manage LLMs.  This work is very beneficial, as it provides a baseline and potential route to follow regarding learning how to use a trained LLM to analyze emails for potential phishing threats, though it does not cover the use of these programs in a consumer-based format.  [6]
+
+
+References: 
+[1] “Bye! The Gmail Blocking Extension.” BYE! Gmail Blocking Extension, www.byeextension.com/. Accessed 29 Sept. 2025. 
+
+[2] “Cloud Email Security - Block Malicious Email Attacks.” Abnormal AI, 2023, abnormal.ai/.
+
+[3] “LLM Classifier | Stalwart Labs.” Stalw.art, 2025, stalw.art/docs/spamfilter/llm/. Accessed 29 Sept. 2025.
+
+[4] Tyagi, Varun. “Introducing the Spam Detection Model with Pre-Trained LLM.” Medium, 20 Mar. 2024, medium.com/@varun.tyagi83/introducing-the-spam-detection-model-with-pre-trained-llm-3eb1f8186ba1. Accessed 29 Sept. 2025.
+
+[5] Dinil Mon Divakaran. “Multimodal LLMs for Phishing Detection.” GASA, 18 Feb. 2025, www.gasa.org/post/multimodal-llms-for-phishing-detection.
+
+[6] “Leveraging LLMs for Phishing Email Detection.” Llmforcyber.com, 2024, www.llmforcyber.com/blog/leveraging-llm-for-phishing-email-detection. Accessed 29 Sept. 2025.
+
+‌
+‌
+‌
+‌
+‌
