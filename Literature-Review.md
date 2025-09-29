@@ -15,7 +15,8 @@ On the GASA webpage, the author discusses a potential method for an LLM phishing
 The author of this resource discusses using Google Colab to run "...LLM-based analyses" to analyze potential phishing emails.  The use of Ollama is also mentioned, with it being used to manage LLMs.  This work is very beneficial, as it provides a baseline and potential route to follow regarding learning how to use a trained LLM to analyze emails for potential phishing threats, though it does not cover the use of these programs in a consumer-based format.  [6]
 
 
-References: 
+## References: 
+
 [1] “Bye! The Gmail Blocking Extension.” BYE! Gmail Blocking Extension, www.byeextension.com/. Accessed 29 Sept. 2025. 
 
 [2] “Cloud Email Security - Block Malicious Email Attacks.” Abnormal AI, 2023, abnormal.ai/.
