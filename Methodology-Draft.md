@@ -6,10 +6,10 @@ A Chrome browser extension will be created, connected to an LLM in order to act 
 The environment will consist of two Windows PCs, one hosting the LLM and the other being used to test it/program and test the extension.
 
 **Important Topics:**
-Google Chrome Extension Programming
-LLM Training
-LLM Integration
-Gmail API
+* Google Chrome Extension Programming
+* LLM Training
+* LLM Integration
+* Gmail API
 
 **Research/Learning:**
 Learning to code Chrome extensions will be a necessary task prior to beginning this project.  Furthermore, learning to train/setup LLMs will be an important task.  Finally, understanding of the Gmail API will be an important addition to the project.  
