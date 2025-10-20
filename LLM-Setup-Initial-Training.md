@@ -2,4 +2,5 @@ Once the LLM has ben finally decided, it will need to be both downloaded and hos
 
 ## Downloading and Setting up Llama LLM
 
-* To Be Updated
+1. Download Ollama (https://ollama.com/download)
+2. 
