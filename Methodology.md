@@ -4,4 +4,4 @@ A Chrome browser extension will be created, connected to an LLM in order to act 
 At the moment, the planned Project Environment includes two separate systems, a simulated client system with the extension loaded on it, and a system hosting the LLM. Overall, the client system will be sending web requests to the LLM system, sending crucial information to the LLM to assist in phishing email detection. The machine hosting the LLM will then respond, having evaluated the information sent by the client system, which the client system will then take to determine further actions.  The backend system will be using Ollama to manage web requests/hosting of the LLM.  
 
 ## Environment Diagram
-<img width="2240" height="1240" alt="Blank board (1)" src="https://github.com/user-attachments/assets/eb4daead-3957-4d5e-80e9-177dac550395" />
+<img width="1740" height="1240" alt="Blank board (1)" src="https://github.com/user-attachments/assets/eb4daead-3957-4d5e-80e9-177dac550395" />
