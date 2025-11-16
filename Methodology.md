@@ -6,3 +6,26 @@ At the moment, the planned Project Environment includes two separate systems, a 
 ### Environment Diagram
 <img width="1320" height="840" alt="Environment Diagram" src="https://github.com/user-attachments/assets/bbaa7ee1-a3e3-4d59-8261-5e58a8bdfe19" />
 
+### Client/Frontend
+Placeholder
+
+**User Input: **
+
+test user input
+
+**Emails: **
+
+test emails
+
+**Web Requests to LLM: **
+
+test web requests
+### LLM/Backend
+
+Placeholder
+
+**Datasets: **
+
+Test datasets
+
+**LLM Responses: **
