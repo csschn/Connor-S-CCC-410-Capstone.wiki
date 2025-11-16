@@ -9,7 +9,7 @@ At the moment, the planned Project Environment includes two separate systems, a 
 ### Client/Frontend
 Placeholder
 
-**User Input: **
+**User Input:**
 
 test user input
 
@@ -17,15 +17,15 @@ test user input
 
 test emails
 
-**Web Requests to LLM: **
+**Web Requests to LLM:**
 
 test web requests
 ### LLM/Backend
 
 Placeholder
 
-**Datasets: **
+**Datasets:**
 
 Test datasets
 
-**LLM Responses: **
+**LLM Responses:**
