@@ -10,11 +10,11 @@ At the moment, the planned Project Environment includes two separate systems, a 
 
 Prior to beginning the creation of the extension, I reviewed several resources Google had to offer regarding the development of extensions for its browser, Google Chrome. Furthermore, I researched the languages that would be required to program this, including HTML/CSS and JavaScript, and the potential IDEs that I would use to create this project.  To continue preparing, I practiced creating extensions by following Google's guide to creating a first, "Hello World" extension. It demonstrated the basic workflows for a chrome extension, such as the creation of a "manifest.json", and setting up the project environment within a dedicated folder. To test the extension, I was able to navigate to an address on my Chrome browser, "chrome://extensions/", where I was then able to load the unpacked version of my extension, testing its functionality. 
 
-After completing the instruction for the initial extension, I began work on the extension for the project, creating a directory to hold the files, as well as a basic UI to test functionality and connection to the backend. This was done through the use of HTMl/CSS and JavaScript, using VSCode as the IDE.
+After completing the instruction for the initial extension, I began work on the extension for the project, creating a directory to hold the files, as well as a basic UI to test functionality and connection to the backend. This was done through the use of HTMl/CSS and JavaScript, using VSCode as the IDE.  One of the most important parts of the extension, the "manifest.json" file, was created.  This file defines permissions and basic important functionalities of the extension.  The below table demonstrates important lines within the file, and their purpose relating to the extension being created.  
 
 **User Input:**
 
-test user input
+Through an interactive part of the extension, users will be able to pose questions to the LLM, regarding actions the LLM has taken or general questions about internet safety.  These questions will be part of the input sent to the LLM through Web Requests.  The extension will then process the response, and display it to the user within the extension.  
 
 **Emails:**
 
