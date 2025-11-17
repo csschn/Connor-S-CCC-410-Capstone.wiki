@@ -16,6 +16,10 @@ After completing the instruction for the initial extension, I began work on the 
 
 The below table demonstrates important lines within the file, and their purpose relating to the extension being created: 
 
+
+Further testing as the extension is developed will also use the "chrome://extensions/" URL, allowing for easy debugging during the development process.  
+The final iteration of the extension will include an accessible UI for the user to interact with, and background processes that check emails the user receives and notify the user of suspicious emails, taking preventative security measures in response to likely phishing emails.
+  
 **User Input:**
 
 Through an interactive part of the extension, users will be able to pose questions to the LLM, regarding actions the LLM has taken or general questions about internet safety.  These questions will be part of the input sent to the LLM through web requests.  The extension will then process the response, and display it to the user within the extension.  
