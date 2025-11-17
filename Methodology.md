@@ -38,6 +38,8 @@ I decided on using Llama's 3.1 8B model, running through Ollama, to base initial
 
 **Datasets:**
 
-Test datasets
+Before integrating datasets with the LLM, we must first download LlaMA-Factory and get it running.  Llama-Factory will be used to tweak the pre-established Llama LLM with datasets related to this projects purpose.  LlaMA-Factory allows for easy tweaking of LLMs within a GUI, and can be found [here](https://github.com/hiyouga/LLaMA-Factory).
+
+Datasets for this project will be chosen through strict review, making sure the of the quality of the data within them and how well they will work with the LLM.  
 
 **LLM Responses:**
