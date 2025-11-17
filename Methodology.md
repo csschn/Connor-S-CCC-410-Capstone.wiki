@@ -16,36 +16,24 @@ After completing the instruction for the initial extension, I began work on the 
 
 The below table code demonstrates the contents of the manifest file:
 
-`{
+    ````
+    {
   "name": "Anti-Phishing Extension",
-
   "description": "Extension targeting potential phishing emails",
-
   "version": "1.0",
-
   "manifest_version": 3,
-
   "action": {
-
     "default_popup": "popup.html",
-
     "default_icon": "phishingicon.png"
-
   },
-
   "background": {
-
     "service_worker": "background.js"
-
   },
-
   "host_permissions": [
-
     "http://127.0.0.1/*"
-
   ]
-
-}`
+}
+    ````
 
 
 Further testing as the extension is developed will also use the "chrome://extensions/" URL, allowing for easy debugging during the development process.  
