@@ -17,7 +17,7 @@ After completing the instruction for the initial extension, I began work on the 
 The below table code demonstrates the contents of the manifest file:
 
 ```
-    {
+{
   "name": "Anti-Phishing Extension",
   "description": "Extension targeting potential phishing emails",
   "version": "1.0",
