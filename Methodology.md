@@ -14,7 +14,24 @@ Prior to beginning the creation of the extension, I reviewed several resources G
 
 After completing the instruction for the initial extension, I began work on the extension for the project, creating a directory to hold the files, as well as a basic UI to test functionality and connection to the backend. This was done through the use of HTMl/CSS and JavaScript, using VSCode as the IDE.  One of the most important parts of the extension, the "manifest.json" file, was created.  This file defines permissions and basic important functionalities of the extension.  
 
-The below table demonstrates important lines within the file, and their purpose relating to the extension being created: 
+The below table code demonstrates the contents of the manifest file:
+
+`{
+  "name": "Anti-Phishing Extension",
+  "description": "Extension targeting potential phishing emails",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "phishingicon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ]
+}`
 
 
 Further testing as the extension is developed will also use the "chrome://extensions/" URL, allowing for easy debugging during the development process.  
