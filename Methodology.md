@@ -43,3 +43,5 @@ Before integrating datasets with the LLM, we must first download LlaMA-Factory a
 Datasets for this project will be chosen through strict review, making sure the of the quality of the data within them and how well they will work with the LLM.  
 
 **LLM Responses:**
+
+The LLM will respond depending on the action being taken through the client.  For a question being asked through the extension window, the LLM will respond like a chatbot, responding to the user's question, which is sent back to the client and displayed in an accessible format.  For routine email screening, the LLM will be prompted to respond with a single score from 0-100, depending on how likely the email is a phishing email.  Several prompts will be tested, determining which prompt works to achieve the best results from the LLM.
