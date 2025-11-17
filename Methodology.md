@@ -18,19 +18,33 @@ The below table code demonstrates the contents of the manifest file:
 
 `{
   "name": "Anti-Phishing Extension",
+
   "description": "Extension targeting potential phishing emails",
+
   "version": "1.0",
+
   "manifest_version": 3,
+
   "action": {
+
     "default_popup": "popup.html",
+
     "default_icon": "phishingicon.png"
+
   },
+
   "background": {
+
     "service_worker": "background.js"
+
   },
+
   "host_permissions": [
+
     "http://127.0.0.1/*"
+
   ]
+
 }`
 
 
