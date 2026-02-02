@@ -3,7 +3,6 @@ The past few weeks' work has consisted of:
 * Migrating Work to a New PC
 * Downloading and setting up Llama-Factory
 
-Project Environment
-***
+## Project Environment
 Other than moving to a new device with different specs, the overall project environment has not changed.  
 
